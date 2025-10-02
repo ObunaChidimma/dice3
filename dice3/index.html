@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/script.js"></script>
+    <title>PigDice</title>
+</head>
+
+<body>
+    <!-- Start Screen -->
+    <div class="start-screen">
+        <h1>🎲 Pig Dice Game 🎲</h1>
+        <input  type="text" id="player1-name" placeholder="Enter Player 1 Name">
+        <input  type="text" id="player2-name" placeholder="Enter Player 2 Name">
+        <button id="start-game-btn">Start Game</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div class="game-container hidden">
+        <h1 id="game-title">Pig Dice Game</h1>
+
+        <div class="game-board">
+            <div class="player player-1 active">
+                <h2 class="player-name">Player 1</h2>
+                <p>🏆 Score: <span class="total-score">0</span></p>
+                <p>🎯 Current: <span class="current-score">0</span></p>
+            </div>
+            <div class="player player-2">
+                <h2 class="player-name">Player 2</h2>
+                <p>🏆 Score: <span class="total-score">0</span></p>
+                <p>🎯 Current: <span class="current-score">0</span></p>
+            </div>
+        </div>
+
+        <div class="die-container">
+            <div class="cube" id="dice-cube">
+                <div class="face face1">
+                    <img src="img/dice1.jpg" alt="Dice" id="dice">
+                </div>
+                <div class="face face2">
+                    <img src="img/dice2.jpg" alt="Dice" id="dice">
+                </div>
+                <div class="face face3">
+                    <img src="img/dice3.jpg" alt="Dice" id="dice">
+                </div>
+                <div class="face face4">
+                    <img src="img/dice4.jpg" alt="Dice" id="dice">
+                </div>
+                <div class="face face5">
+                    <img src="img/dice5.jpg" alt="Dice" id="dice">
+                </div>
+                <div class="face face6">
+                    <img src="img/dice6.jpg" alt="Dice" id="dice">
+                </div>
+            </div>
+        </div>
+        <div class="controls">
+            <button class="btn" id="roll-btn">🎲 Roll Dice</button>
+            <button class="btn" id="hold-btn">✋ Hold</button>
+            <button class="btn" id="new-game-btn">🔄 New Game</button>
+        </div>
+
+        <div class="winner-message" id="winner-message"></div>
+    </div>
+
+    <!-- Start Popup -->
+    <div class="popup hidden" id="start-popup">
+        <h2>Get Ready!</h2>
+        <p>The game is starting...</p>
+    </div>
+</body>
+
+</html>
